@@ -15,7 +15,7 @@ nav.lang a[aria-current]{background:var(--sun);color:#1a1a1a;font-weight:700}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center;padding:24px 0 48px}
 h1{font-size:clamp(34px,6vw,56px);line-height:1.05;margin:0 0 16px}
 .lead{font-size:21px;color:var(--muted);margin:0 0 24px}
-.soon{display:inline-block;background:var(--red);color:#fff;font-weight:700;padding:14px 22px;border-radius:14px}
+.soon{display:inline-block;text-decoration:none;background:var(--red);color:#fff;font-weight:700;padding:14px 22px;border-radius:14px}
 .hero .pic{background:var(--sun);border-radius:28px;padding:24px;text-align:center}
 .hero .pic img{width:min(100%,270px);margin:0 auto}
 h2{font-size:30px;margin:0 0 20px}
